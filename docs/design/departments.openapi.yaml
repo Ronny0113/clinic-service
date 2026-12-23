@@ -53,6 +53,10 @@ paths:
             example: {name: Консультативное}
       responses:
         '201':
+          headers:
+            Location:
+              description: URI созданного ресурса
+              schema: {type: string, format: uri-reference}
           description: Отделение создано
           content:
             application/json:
@@ -112,6 +116,10 @@ paths:
             example: {number: '101', specialties: [Терапевт, Кардиолог]}
       responses:
         '201':
+          headers:
+            Location:
+              description: URI созданного ресурса
+              schema: {type: string, format: uri-reference}
           description: Кабинет создан
           content:
             application/json:
@@ -147,6 +155,10 @@ paths:
             example: {slot_id: 13}
       responses:
         '201':
+          headers:
+            Location:
+              description: URI созданного ресурса
+              schema: {type: string, format: uri-reference}
           description: Кабинет закреплён за слотом
           content:
             application/json:
